@@ -15,3 +15,7 @@ Run `npx nx connect-to-nx-cloud` to enable [remote caching](https://nx.app) and 
 ## Further help
 
 Visit the [Nx Documentation](https://nx.dev) to learn more.
+
+## About This Repository
+
+This repository is an Nx monorepo demonstrating how to manage and deploy multiple Deno applications together. It contains a [Deno Fresh](https://fresh.deno.dev) web app (`thats-fresh`) in the `apps/` directory and a shared `ui-button` library in `libs/`, both built and orchestrated using the `@nrwl/deno` Nx plugin. The workspace is set up to showcase deploying Deno projects to [Deno Deploy](https://deno.com/deploy) within a structured monorepo.
